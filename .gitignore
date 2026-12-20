@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+/results/
+/figures/
+/reports/
+/tmp/
+/recomputed/
+/code/endface_results/
